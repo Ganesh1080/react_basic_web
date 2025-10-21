@@ -1,0 +1,220 @@
+
+/* nav bar */
+.Top_nav{
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  border-bottom:1px solid rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  justify-content: space-around;
+  height: 80px;
+  align-items: center;
+margin-bottom: 30px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* 👈 adds smooth shadow below navbar */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo_head{
+  font-weight: bold;
+  font-size: 24px;
+}
+.span1{
+  color: orange;
+  font-weight: bold;
+}
+.span2{
+  color: grey;
+  font-weight: 100;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+input[type="text"]{
+  border-radius: 20px;
+  padding: 5px 10px;
+  width: 250px;
+  border: none;
+  background-color: rgb(248, 248, 248);
+}
+ul li a{
+  text-decoration: none;
+  color: black;
+}
+
+
+/* nav bar 2 */
+.departments_navbar {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  background: white;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.departments_navbar li {
+  position: relative;
+}
+
+.departments_navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.departments_navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: burlywood;
+  transition: width 0.4s ease-in-out;
+}
+
+.departments_navbar a:hover {
+  color: #b8860b; 
+}
+
+.departments_navbar a:hover::after {
+  width: 100%;
+}
+
+
+
+/* hero section */
+.hero_images_body {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  height: 600px;
+  justify-content: center;
+  margin: 15px;
+  
+}
+.left{
+  width: 50%;
+}
+.right{
+  width: 30%;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.img1{
+  border-radius: 10px;
+  width: 100%;
+  height: 610px;
+  object-fit: cover;
+  position: relative;
+}
+.hero_button {
+  position: absolute;
+  left: 16%;
+  top: 90%;
+  background: linear-gradient(135deg, #f0c27b, #4b1248); /* gradient for depth */
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease; /* smooth hover */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Hover effect */
+.hero_button:hover {
+  transform: translateY(-3px) scale(1.05); /* lift and slightly enlarge */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #f5d6a1, #7b3f9c);
+}
+
+/* Active / click effect */
+.hero_button:active {
+  transform: translateY(0px) scale(0.98); /* press effect */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: subtle glow on hover */
+.hero_button::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: calc(100% + 10px);
+  height: calc(100% + 10px);
+  border-radius: 10px;
+  opacity: 0;
+  background: rgba(255, 255, 255, 0.2);
+  transition: opacity 0.3s ease;
+}
+
+.hero_button:hover::after {
+  opacity: 1;
+}
+
+.img2, .img3{
+  width: 100%;
+  height: 300px;
+    border-radius: 10px;
+      object-fit: cover;
+}
+
+/* Category */
+.category_body h1{
+
+  color: #4b1248;
+}
+.category_cards{
+  display: flex;
+  gap: 20px;
+  height: 200px;
+  width: 100%;
+  margin: 20px;
+  justify-content: space-around;
+  text-align: center;
+  align-items: center;
+}
+.card {
+  width: 300px;
+  height: 130px;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  transition: all 0.3s ease; 
+}
+
+/* On hover: lift the card slightly */
+.card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  border-color: #f0c27b; 
+}
+
+.fa-solid {
+  color: bisque;
+}
+.category_left_navbar{
+    margin-top: 50px;
+  margin-left: 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* next and perious button */
+.nav-btn{
+  border: 1px solid black;
+  border-radius: 20%;
+  background-color: rgb(254, 250, 250);
+}
